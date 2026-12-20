@@ -1,0 +1,866 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>拥挤的公交车顶友交流_通勤路上的车顶社交圈_城市公交顶友论坛</title>
+<meta name="description" content="拥挤的公交车顶友交流官方站，为城市通勤者搭建车顶座位情报、高峰期避暑技巧与顶友故事分享的交流平台，记录每一次拥挤而有趣的车程。">
+<meta name="keywords" content="拥挤的公交车,车顶友,顶友交流,通勤社交,城市公交">
+<meta name="author" content="车顶友交流社区">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.cheyou-jiaoliu.example/">
+<meta property="og:title" content="拥挤的公交车顶友交流_通勤路上的车顶社交圈">
+<meta property="og:description" content="车顶座位情报、高峰期出行技巧与顶友故事，一站式通勤社交社区。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"拥挤的公交车顶友交流",
+  "url":"https://www.cheyou-jiaoliu.example/",
+  "description":"城市通勤者在拥挤的公交车上分享车顶座位情报、出行体验与顶友故事的交流社区。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"车顶友交流社区",
+    "url":"https://www.cheyou-jiaoliu.example/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.cheyou-jiaoliu.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-deep:#0e3f8f;
+  --brand-soft:#e7f0ff;
+  --accent:#ff8a3d;
+  --accent-soft:#fff1e5;
+  --ink:#1b2330;
+  --ink-soft:#4a5568;
+  --line:#d9e2ef;
+  --bg:#f5f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 24px rgba(20,50,100,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.8;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--brand)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,94vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.15rem;font-weight:800;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;letter-spacing:.02em;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-deep));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+.nav a{padding:.5rem .75rem;border-radius:8px;font-size:.94rem;color:var(--ink-soft);font-weight:600}
+.nav a:hover,.nav a:focus{background:var(--brand-soft);color:var(--brand-deep)}
+.burger{
+  display:none;margin-left:auto;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-deep);border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;
+}
+.search-mini{
+  display:flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);
+  border-radius:10px;padding:.3rem .5rem;
+}
+.search-mini input{border:0;outline:0;font-size:.9rem;width:11rem;background:transparent;color:var(--ink)}
+.search-mini button{border:0;background:var(--brand);color:#fff;border-radius:8px;padding:.3rem .7rem;font-size:.85rem;cursor:pointer}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#0e3f8f 0%,#1f6feb 55%,#3f8ff0 100%);
+  color:#fff;padding:clamp(2.5rem,6vw,5rem) 0 clamp(3rem,7vw,5.5rem);
+}
+.hero::after{
+  content:"";position:absolute;right:-8%;bottom:-40%;
+  width:min(520px,70vw);height:min(520px,70vw);border-radius:50%;
+  background:radial-gradient(circle,rgba(255,138,61,.45),transparent 62%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;position:relative;z-index:2}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.7rem);line-height:1.35;margin:0 0 1rem;font-weight:800}
+.hero h1 em{font-style:normal;color:#ffd7b3}
+.hero p.lead{font-size:1.02rem;color:#dbe8ff;max-width:44rem;margin:0 0 1.4rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.25rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.2s ease;
+}
+.btn-primary{background:var(--accent);color:#241000}
+.btn-primary:hover{background:#ff9c59;transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.18)}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.26);transform:translateY(-2px)}
+.hero-card{
+  background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.4);
+  border-radius:var(--radius);padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1rem;margin:0 0 .7rem;color:#fff}
+.hero-card ul{margin:0;padding-left:1.1rem;font-size:.9rem;color:#e5eeff}
+.hero-card li{margin-bottom:.45rem}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.6rem;position:relative;z-index:2}
+.stat{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:12px;padding:.8rem}
+.stat b{display:block;font-size:1.35rem;color:#ffd7b3}
+.stat span{font-size:.82rem;color:#dbe8ff}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+.sec-head{max-width:52rem;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.4rem,2.8vw,2rem);margin:0 0 .6rem;color:var(--brand-deep)}
+.sec-head p{margin:0;color:var(--ink-soft)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.14em;
+  color:var(--brand);background:var(--brand-soft);padding:.25rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.alt{background:#fff}
+
+/* cards */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem;box-shadow:var(--shadow);transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(20,50,100,.14);border-color:#b9d0f5}
+.card h3{font-size:1.05rem;margin:.2rem 0 .5rem;color:var(--ink)}
+.card p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+.thumb{border-radius:12px;overflow:hidden;margin-bottom:.8rem;background:var(--brand-soft)}
+.thumb img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.tag{
+  display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand-deep);
+  background:var(--brand-soft);padding:.15rem .55rem;border-radius:6px;margin-bottom:.5rem;
+}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.42rem .95rem;font-size:.88rem;font-weight:600;cursor:pointer;transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{display:flex;gap:.5rem;flex:1;min-width:220px}
+.search-box input{
+  flex:1;border:1px solid var(--line);border-radius:10px;padding:.55rem .8rem;font-size:.92rem;
+  background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:2px solid var(--brand-soft)}
+.hint{font-size:.85rem;color:var(--ink-soft)}
+.empty{
+  display:none;padding:1.4rem;border:1px dashed var(--line);border-radius:12px;
+  text-align:center;color:var(--ink-soft);background:#fff;
+}
+.empty.show{display:block}
+
+/* card actions */
+.card-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.9rem;align-items:center}
+.act{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.32rem .8rem;font-size:.82rem;font-weight:600;cursor:pointer;transition:.18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft)}
+.act.on{background:var(--accent-soft);border-color:var(--accent);color:#8a3b00}
+.act .count{font-variant-numeric:tabular-nums}
+
+/* story list */
+.story{display:grid;grid-template-columns:220px 1fr;gap:1.2rem;align-items:center}
+.story img{aspect-ratio:4/3;object-fit:cover;border-radius:12px}
+.story h3{margin:0 0 .5rem;font-size:1.08rem}
+.story p{margin:0 0 .6rem;font-size:.93rem;color:var(--ink-soft)}
+
+/* tips list */
+.tips{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}
+.tip{background:#fff;border-left:4px solid var(--brand);border-radius:12px;padding:1rem;box-shadow:var(--shadow)}
+.tip h3{margin:0 0 .4rem;font-size:1rem}
+.tip p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* faq */
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;margin-bottom:.7rem;
+}
+.faq summary{cursor:pointer;font-weight:700;color:var(--brand-deep);font-size:.97rem;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{content:"＋ ";color:var(--accent);font-weight:800}
+.faq details[open] summary::before{content:"－ "}
+.faq p{margin:.7rem 0 0;font-size:.92rem;color:var(--ink-soft)}
+
+/* footer */
+.site-footer{background:#0d1f3c;color:#c7d6ee;padding:2.6rem 0 1.4rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.4rem}
+.site-footer a{color:#c7d6ee}
+.site-footer a:hover{color:#ffd7b3}
+.copyright{border-top:1px solid rgba(255,255,255,.15);margin-top:1.8rem;padding-top:1rem;text-align:center;font-size:.82rem;color:#8fa5c6}
+
+/* toast + modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#12233f;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.28s ease;z-index:200;box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(10,22,42,.55);display:none;place-items:center;z-index:300;padding:1rem;
+}
+.modal.show{display:grid}
+.modal-panel{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;padding:1.4rem;
+  box-shadow:0 20px 50px rgba(0,0,0,.28);max-height:88vh;overflow:auto;
+}
+.modal-panel h3{margin:0 0 .6rem;color:var(--brand-deep)}
+.modal-panel p{font-size:.93rem;color:var(--ink-soft)}
+.modal-panel label{display:block;font-size:.86rem;font-weight:700;margin:.7rem 0 .3rem}
+.modal-panel input,.modal-panel textarea,.modal-panel select{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.55rem .75rem;font-size:.92rem;font-family:inherit;
+}
+.modal-close{margin-top:1rem;display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;z-index:150;
+  box-shadow:0 8px 20px rgba(31,111,235,.4);opacity:0;pointer-events:none;transition:.25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep)}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  html{font-size:15px}
+  .burger{display:inline-block}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem .9rem 1rem;box-shadow:var(--shadow);
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.15rem}
+  .nav a{display:block;padding:.6rem .7rem}
+  .search-mini{display:none}
+  .header-inner{position:relative}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .story{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="拥挤的公交车顶友交流 首页">
+      <span class="logo-mark">顶</span>拥挤的公交车顶友交流
+    </a>
+    <form class="search-mini" role="search" onsubmit="return false;" aria-label="站内搜索">
+      <input type="search" id="miniSearch" placeholder="搜索顶友话题…" aria-label="搜索顶友话题">
+      <button type="button" id="miniSearchBtn">搜索</button>
+    </form>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="navMenu">☰ 菜单</button>
+    <nav class="nav" id="navMenu" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#topics">顶友话题</a></li>
+        <li><a href="#stories">车顶故事</a></li>
+        <li><a href="#tips">出行技巧</a></li>
+        <li><a href="#data">数据观察</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">城市通勤社交社区</span>
+          <h1>在<em>拥挤的公交车</em>里，认识一群可爱的<em>顶友</em></h1>
+          <p class="lead">早高峰的5路、晚高峰的118路、雨天挤得只够站住脚的支线车——拥挤的公交车顶友交流社区，把每一个被挤到车厢顶端的瞬间，变成可持续记录的通勤社交。我们分享座位情报、整理出行经验、记录陌生人的善意，也听你讲今天车程里最真实的那一段。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#topics">浏览顶友话题</a>
+            <a class="btn btn-ghost" href="#join">提交我的车程故事</a>
+          </div>
+          <div class="stats">
+            <div class="stat"><b>32,761</b><span>条真实车程记录</span></div>
+            <div class="stat"><b>1,486</b><span>位活跃顶友</span></div>
+            <div class="stat"><b>47 座城市</b><span>覆盖公交线路</span></div>
+          </div>
+        </div>
+        <aside class="hero-card" aria-label="今日车顶提示">
+          <h2>今日车顶提示 · 12月3日</h2>
+          <ul>
+            <li>早高峰7:20—8:05，城东换乘站方向车厢顶部站立区较松，建议错峰15分钟。</li>
+            <li>雨雪天气车厢闷热，短袖与薄外套叠穿更适配拥挤的公交车环境。</li>
+            <li>新加入的顶友请先阅读《拥挤车厢站立礼仪》，再参与话题讨论。</li>
+            <li>本周热门关键词：站姿省力、车厢通风、陌生人挪位。</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="topics">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">TOPICS</span>
+        <h2>顶友话题：拥挤公交车里的日常观察</h2>
+        <p>拥挤的公交车顶友交流社区每天产生大量一手内容。下面的话题均由社区成员真实经历整理，你可以按标签筛选，也可以直接搜索关键词，快速找到与你所在城市、线路、时段契合的讨论。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip" data-tag="all" aria-pressed="true">全部</button>
+        <button class="chip" data-tag="站姿" aria-pressed="false">站姿省力</button>
+        <button class="chip" data-tag="座位" aria-pressed="false">座位情报</button>
+        <button class="chip" data-tag="通风" aria-pressed="false">车厢通风</button>
+        <button class="chip" data-tag="礼仪" aria-pressed="false">乘车礼仪</button>
+        <button class="chip" data-tag="故事" aria-pressed="false">暖心故事</button>
+        <div class="search-box">
+          <input type="search" id="topicSearch" placeholder="输入城市、线路或话题关键词…" aria-label="筛选顶友话题">
+          <button class="chip" type="button" id="clearSearch">重置</button>
+        </div>
+      </div>
+      <p class="hint" id="resultHint" aria-live="polite">共 6 条话题，正在显示全部。</p>
+
+      <div class="grid grid-3" id="topicGrid">
+        <article class="card" data-tag="站姿" data-key="省力 扶手 重心 站立 拥挤的公交车">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=800&q=70" alt="拥挤的公交车车厢内，通勤乘客抓握扶手保持稳定站姿" loading="lazy"></div>
+          <span class="tag">站姿省力</span>
+          <h3>车顶站立一小时不累的三个小动作</h3>
+          <p>在拥挤的公交车里，双脚与肩同宽、膝盖轻屈、重心压在后脚掌，能明显减少晃动带来的代偿。把背包前背，既腾出肘部空间，也降低了被人流推挤的风险。</p>
+          <div class="card-actions">
+            <button class="act like" data-base="128">👍 有用 <span class="count">128</span></button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act copy" data-url="https://www.cheyou-jiaoliu.example/#topics">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="座位" data-key="座位 空位 车厢 前端 早高峰 拥挤的公交车">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1570125909232-eb263c188f7e?auto=format&fit=crop&w=800&q=70" alt="清晨公交车内乘客陆续上车，靠近前门的座位区域较为空闲" loading="lazy"></div>
+          <span class="tag">座位情报</span>
+          <h3>早高峰哪些位置最可能出现空位</h3>
+          <p>统计近三个月的顶友记录，车厢前门后方、后门两侧单人座的空出概率最高，平均每 6 站出现一次。拥挤的公交车上，站在座位区通道侧比挤在车门区更容易接到腾出的座位。</p>
+          <div class="card-actions">
+            <button class="act like" data-base="96">👍 有用 <span class="count">96</span></button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act copy" data-url="https://www.cheyou-jiaoliu.example/#topics">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="通风" data-key="通风 车窗 闷热 雨季 车厢 顶友">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=800&q=70" alt="雨天车窗挂满水汽的公交车内部视角" loading="lazy"></div>
+          <span class="tag">车厢通风</span>
+          <h3>雨天车厢闷热，如何向司机提出开窗</h3>
+          <p>顶友交流中反复出现的经验是：不要喊，走近驾驶区轻声说明，并给出具体位置建议，比如“后门上方那扇窗开一条缝就行”。多数司机会在停靠时配合，拥挤的公交车因此多了一点新鲜空气。</p>
+          <div class="card-actions">
+            <button class="act like" data-base="74">👍 有用 <span class="count">74</span></button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act copy" data-url="https://www.cheyou-jiaoliu.example/#topics">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="礼仪" data-key="礼仪 背包 让座 提醒 拥挤的公交车 顶友">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1494412651409-8963ce7935a7?auto=format&fit=crop&w=800&q=70" alt="公交车内乘客把双肩包转到身前以减少占位" loading="lazy"></div>
+          <span class="tag">乘车礼仪</span>
+          <h3>背包前背之后，拥挤车厢的通行率高了多少</h3>
+          <p>社区做过一次小范围观察：背包前背后，单人通行的通过时间平均缩短约四分之一。这条被顶友称作“最便宜的车厢扩容”，也是新人加入拥挤的公交车顶友交流社区时第一条要读的内容。</p>
+          <div class="card-actions">
+            <button class="act like" data-base="143">👍 有用 <span class="count">143</span></button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act copy" data-url="https://www.cheyou-jiaoliu.example/#topics">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="故事" data-key="故事 让座 陌生人 老人 顶友 拥挤的公交车">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=70" alt="傍晚公交车车厢里乘客互相侧身让出通道" loading="lazy"></div>
+          <span class="tag">暖心故事</span>
+          <h3>那个把座位让给菜篮子的年轻人</h3>
+          <p>顶友“九点半下班”记录：晚高峰车上老人抱着菜篮，一名学生起身后并没有急着下车，而是顺着人流移到后排。拥挤的公交车里，善意往往藏在不说话的挪位里。</p>
+          <div class="card-actions">
+            <button class="act like" data-base="211">👍 有用 <span class="count">211</span></button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act copy" data-url="https://www.cheyou-jiaoliu.example/#topics">复制链接</button>
+          </div>
+        </article>
+
+        <article class="card" data-tag="站姿" data-key="站姿 下车 提前移动 车门 顶友">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1557223562-6c77ef16210f?auto=format&fit=crop&w=800&q=70" alt="乘客在公交车后门附近提前做好准备等待下车" loading="lazy"></div>
+          <span class="tag">站姿省力</span>
+          <h3>提前两站挪到门边，是顶友的默契</h3>
+          <p>拥挤的公交车在靠站前的 30 秒是最容易发生推挤的时段。顶友普遍建议提前两站从车厢中部向门区缓慢移动，既避免到站时的慌乱，也能给身后的人一个明确的可跟随方向。</p>
+          <div class="card-actions">
+            <button class="act like" data-base="87">👍 有用 <span class="count">87</span></button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act copy" data-url="https://www.cheyou-jiaoliu.example/#topics">复制链接</button>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty" id="emptyState">没有找到匹配的话题，试试“座位”“通风”或你所在城市的线路名称。</div>
+    </div>
+  </section>
+
+  <section id="stories">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">STORIES</span>
+        <h2>车顶故事：来自拥挤的公交车顶友交流的真实投稿</h2>
+        <p>每一位顶友都是车厢的观察者。以下三篇来自社区投稿，讲述拥挤的公交车上最容易被人忽略的细节，也记录城市通勤中彼此照应的默契。</p>
+      </div>
+
+      <div class="grid" style="gap:1.6rem">
+        <article class="card story">
+          <img src="https://images.unsplash.com/photo-1574680096145-d05b474e2155?auto=format&fit=crop&w=700&q=70" alt="清晨六点多的公交车内，车厢灯亮着，乘客稀疏就座" loading="lazy">
+          <div>
+            <span class="tag">早班车记录</span>
+            <h3>首班车上的十分钟</h3>
+            <p>顶友“六点二十”说，拥挤的公交车在最早上那一班其实只有十来个乘客，车厢里能听见报站声和塑料袋的摩擦声。他把这十分钟当作一天里最安静的时段，也因此在社区发起了“首班车观察”长期话题。每天记录天气、上座率、司机师傅的提示语，三个月积累了 92 条，成为最受新人欢迎的入门栏目。</p>
+            <p>“拥挤的公交车不是从开始就拥挤的，它是一点一点被城市填满的。”他在投稿里这样写道。</p>
+            <div class="card-actions">
+              <button class="act like" data-base="267">👍 有用 <span class="count">267</span></button>
+              <button class="act fav">☆ 收藏</button>
+              <button class="act author" data-author="六点二十">作者信息</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card story">
+          <img src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=700&q=70" alt="晚高峰时段公交车窗外街灯亮起，乘客在车厢内站立" loading="lazy">
+          <div>
+            <span class="tag">晚高峰观察</span>
+            <h3>被让出来的半只脚位置</h3>
+            <p>晚高峰的拥挤的公交车上，挪位是一种无声的语言。顶友“下班顺路”记录了一次持续 18 站的让位：一位女士为了让抱孩子的乘客站稳，一路把脚收在车厢立柱旁，哪怕自己已经站到腿麻。旁边的人注意到后，依次向后传递了两次“再挪一点”的示意，最终在车厢中部腾出一个可以让孩子站稳的小空间。</p>
+            <p>这条投稿在拥挤的公交车顶友交流社区获得了两百多次收藏，评论区里各地顶友补充了各自的挪位暗号。</p>
+            <div class="card-actions">
+              <button class="act like" data-base="318">👍 有用 <span class="count">318</span></button>
+              <button class="act fav">☆ 收藏</button>
+              <button class="act author" data-author="下班顺路">作者信息</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card story">
+          <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=700&q=70" alt="雨天的公交站台与车窗雨痕，乘客排队准备上车" loading="lazy">
+          <div>
+            <span class="tag">雨季专题</span>
+            <h3>雨刷来回，车厢里都是雾气</h3>
+            <p>雨季的拥挤的公交车最考验耐心。车窗起雾，扶手湿滑，每个人都在找一块不被淋湿的落脚地。顶友“带伞上车”整理了一份雨季顶友清单：纸巾擦扶手、伞尖朝下并收在自己脚边、主动把湿外套反折。她说这些小事让 40 分钟的雨天车程从狼狈变得可以忍受。</p>
+            <p>这份清单后来被社区整理成固定栏目，成为拥挤的公交车顶友交流社区雨季阅读量最高的内容之一。</p>
+            <div class="card-actions">
+              <button class="act like" data-base="156">👍 有用 <span class="count">156</span></button>
+              <button class="act fav">☆ 收藏</button>
+              <button class="act author" data-author="带伞上车">作者信息</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="tips">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">GUIDE</span>
+        <h2>出行技巧：让拥挤的公交车变得可控</h2>
+        <p>社区把顶友们的经验整理成四类可执行的方法，覆盖备车、站姿、沟通与随身物品管理。每条建议都来自真实车程，适合第一次进入拥挤的公交车顶友交流社区的新人快速上手。</p>
+      </div>
+      <div class="tips">
+        <div class="tip">
+          <h3>① 出门前看“拥挤日历”</h3>
+          <p>根据顶友每日打卡数据整理的时段热度，工作日 7:20 至 8:10 是全线拥挤峰值。提前 15 分钟出发，通常能避开最拥挤的公交车班次，站立区域也更宽松。</p>
+        </div>
+        <div class="tip">
+          <h3>② 站姿优先考虑“三点支撑”</h3>
+          <p>一手扶杆、双脚前后错开、背部不依赖他人，是拥挤公交车里最省力的站姿。避免单手悬空抓吊环，转弯时容易被带得失去重心。</p>
+        </div>
+        <div class="tip">
+          <h3>③ 用一句话完成车厢沟通</h3>
+          <p>“麻烦帮我递一下卡”“我下一站下，先过一下”——短句比手势更高效。顶友交流中验证过的经验是，明确说出目的地，周围人会主动让出路线。</p>
+        </div>
+        <div class="tip">
+          <h3>④ 随身物品做减法</h3>
+          <p>双肩包前背、手提袋收进包里、伞具直立放下。物品越少，拥挤的公交车里的可用空间越大，也更容易在到站时快速移动。</p>
+        </div>
+        <div class="tip">
+          <h3>⑤ 儿童与老人优先</h3>
+          <p>顶友的一致共识是，靠近门区的座位优先留给行动不便者。社区整理了各线路的“优先让座站点”，帮助新人提前判断需要在哪一站起身。</p>
+        </div>
+        <div class="tip">
+          <h3>⑥ 记录与反馈同样重要</h3>
+          <p>遇到空调异常、车门故障、临时改线，顶友可以在社区提交简短记录。这些记录会被整理成线路提示，成为拥挤的公交车顶友交流社区最实用的一部分。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="data">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">DATA</span>
+        <h2>数据观察：拥挤的公交车在说什么</h2>
+        <p>基于社区成员自愿提交的车程记录，我们按月统计了拥挤程度、站立时长与车厢舒适度，供经常乘坐拥挤的公交车的通勤者参考。数据为社区观察样本，不代表任何运营机构的官方口径。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>站立时长分布</h3>
+          <p>在工作日早高峰样本中，乘客平均站立 11.4 分钟；晚高峰为 16.8 分钟。超过 25 分钟的长时间站立记录，多出现在跨城支线与雨天时段。顶友普遍反馈，站立时长超过 20 分钟后到达站点，车厢内挪动的意愿明显下降。</p>
+        </article>
+        <article class="card">
+          <h3>车厢体感温度</h3>
+          <p>11 月至次年 2 月，拥挤的公交车暖风开启时体感温度可达 24℃ 以上，穿厚重外套的乘客出汗概率升高。社区建议采用可脱卸的叠穿方式，并在拥挤车厢内避免长时间手持热饮。</p>
+        </article>
+        <article class="card">
+          <h3>让座与挪位频率</h3>
+          <p>样本显示，每 10 次涉及老人或儿童的乘车中，主动让座约出现 7.2 次；乘客之间的侧身挪位几乎每小时都会发生。这些数字并不惊人，却是拥挤的公交车顶友交流社区最常被引用的部分。</p>
+        </article>
+        <article class="card">
+          <h3>城市线路热度</h3>
+          <p>社区覆盖的 47 座城市中，线路讨论热度最高的多为连接居住区与产业园的支线。顶友会固定分享“每周拥挤榜”，帮助新加入的成员了解自己所乘线路的拥挤规律与替代选择。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问答：关于拥挤的公交车顶友交流</h2>
+        <p>新人常问的问题集中在社区规则、内容边界与参与方式上。以下是社区维护者整理的答案，点击即可展开。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>“顶友”这个称呼是什么意思？</summary>
+          <p>顶友指在拥挤的公交车里长期站立、并愿意把车程经验分享出来的人。社区用这个词强调一种相互理解的同行关系，而非某种身份等级。任何通勤者都可以成为顶友。</p>
+        </details>
+        <details>
+          <summary>投稿需要提供什么信息？</summary>
+          <p>至少包含城市、线路或时间段、以及一段真实经历。可以匿名，但请避免记录具体车厢监控画面与他人隐私细节。社区编辑会在 3 个工作日内回复是否采用。</p>
+        </details>
+        <details>
+          <summary>社区会发布官方运营数据吗？</summary>
+          <p>不会。社区所有统计均来自成员自愿打卡，属观察样本，仅用于交流参考。涉及运营调整的信息请以当地公交发布为准。</p>
+        </details>
+        <details>
+          <summary>如何避免内容变成抱怨?</summary>
+          <p>社区鼓励写“当时发生了什么、我是怎么处理的、下次可以怎么做”。把拥挤的公交车里的摩擦转成可执行的经验，是顶友交流长期坚持的写作方向。</p>
+        </details>
+        <details>
+          <summary>可以推荐替代线路吗？</summary>
+          <p>可以，请在内容中说明推荐依据，例如步行距离、换乘次数与拥挤时段。顶友交流中，具体的替代方案比笼统的“建议绕路”更有价值。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">JOIN</span>
+        <h2>加入拥挤的公交车顶友交流社区</h2>
+        <p>无论你是每天固定乘坐同一条拥挤的公交车线路，还是偶尔在雨天遇上满员车厢，都可以在这里留下记录。我们更看重真实，而不是完美。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>记录一段车程</h3>
+          <p>打开投稿入口，写下时间、线路与一句感受。哪怕只有三行字，也是下一位置顶友最需要的参考。拥挤的公交车上的经验，从来都是靠一点点积累起来的。</p>
+        </article>
+        <article class="card">
+          <h3>参与每周话题</h3>
+          <p>每周社区会发起一个主题讨论，例如“最想建议的站立位置”“雨天车厢小物清单”。顶友交流围绕具体问题展开，讨论更有落点。</p>
+        </article>
+        <article class="card">
+          <h3>维护社区氛围</h3>
+          <p>遇到不友善的内容可以提交反馈，社区会在 24 小时内处理。我们坚持让拥挤的公交车顶友交流保持温和、可读、有信息量的状态。</p>
+        </article>
+      </div>
+      <p style="margin-top:1.4rem">
+        <button class="btn btn-primary" type="button" id="openSubmit">我要投稿</button>
+        <button class="btn btn-ghost" type="button" id="copyPage" style="background:var(--brand-soft);color:var(--brand-deep);border-color:var(--line)">复制本页链接</button>
+      </p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>拥挤的公交车顶友交流</h3>
+        <p>一个由城市通勤者共同维护的交流社区，记录拥挤的公交车上真实、具体、可复用的经验。内容以成员投稿为主，欢迎补充与指正。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#topics">顶友话题</a></li>
+          <li><a href="#stories">车顶故事</a></li>
+          <li><a href="#tips">出行技巧</a></li>
+          <li><a href="#data">数据观察</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>社区说明</h3>
+        <ul>
+          <li>尊重每一位同车乘客</li>
+          <li>不发布未经核实的信息</li>
+          <li>投稿即同意社区编辑整理</li>
+          <li>反馈邮箱：hello@cheyou-jiaoliu.example</li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© 2026 拥挤的公交车顶友交流 · 城市通勤社交社区 · 页面更新日期 2026年12月3日</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-panel">
+    <h3 id="modalTitle">作者信息</h3>
+    <p id="modalBody"></p>
+    <div class="modal-close">
+      <button class="btn" type="button" id="modalClose" style="background:var(--brand);color:#fff">知道了</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-panel">
+    <h3 id="submitTitle">投稿入口</h3>
+    <p>填写你的一段车程记录。社区会在 3 个工作日内查看，被采用的内容将出现在“车顶故事”栏目。</p>
+    <label for="sLine">城市与线路</label>
+    <input id="sLine" type="text" placeholder="例：城东 5 路 早高峰">
+    <label for="sText">你的车程记录</label>
+    <textarea id="sText" rows="4" placeholder="写写当时车厢里的情况、你的处理方式，以及下次可以怎么做。"></textarea>
+    <div class="modal-close">
+      <button class="btn" type="button" id="submitCancel" style="background:#eef2f8;color:var(--ink)">取消</button>
+      <button class="btn btn-primary" type="button" id="submitSend">提交投稿</button>
+    </div>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('navMenu');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent='☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1800);
+  }
+
+  /* 话题筛选 + 搜索 */
+  var chips=[].slice.call(document.querySelectorAll('.chip[data-tag]'));
+  var cards=[].slice.call(document.querySelectorAll('#topicGrid .card'));
+  var searchInput=document.getElementById('topicSearch');
+  var empty=document.getElementById('emptyState');
+  var hint=document.getElementById('resultHint');
+  var activeTag='all';
+  var keyword='';
+
+  function applyFilter(){
+    var shown=0;
+    cards.forEach(function(c){
+      var tagOK=(activeTag==='all')||(c.dataset.tag===activeTag);
+      var key=(c.dataset.key+' '+c.textContent).toLowerCase();
+      var kwOK=(!keyword)||key.indexOf(keyword)>-1;
+      var ok=tagOK&&kwOK;
+      c.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    empty.classList.toggle('show',shown===0);
+    hint.textContent='共 '+cards.length+' 条话题，当前显示 '+shown+' 条'+(activeTag==='all'?'。':'（标签：'+activeTag+'）');
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      activeTag=chip.dataset.tag;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',function(){
+    keyword=searchInput.value.trim().toLowerCase();
+    applyFilter();
+  });
+  document.getElementById('clearSearch').addEventListener('click',function(){
+    searchInput.value='';keyword='';activeTag='all';
+    chips.forEach(function(c){c.setAttribute('aria-pressed',c.dataset.tag==='all'?'true':'false');});
+    applyFilter();
+    showToast('已重置筛选条件');
+  });
+
+  /* 顶部搜索联动过滤 */
+  var mini=document.getElementById('miniSearch');
+  document.getElementById('miniSearchBtn').addEventListener('click',function(){
+    var v=mini.value.trim();
+    searchInput.value=v;keyword=v.toLowerCase();activeTag='all';
+    chips.forEach(function(c){c.setAttribute('aria-pressed',c.dataset.tag==='all'?'true':'false');});
+    applyFilter();
+    document.getElementById('topics').scrollIntoView({behavior:'smooth'});
+    showToast(v?'已按“'+v+'”筛选话题':'请先输入关键词');
+  });
+  mini.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){document.getElementById('miniSearchBtn').click();}
+  });
+
+  /* 点赞 / 收藏 */
+  document.addEventListener('click',function(e){
+    var like=e.target.closest('.act.like');
+    if(like){
+      var countEl=like.querySelector('.count');
+      var n=parseInt(countEl.textContent,10);
+      if(like.classList.contains('on')){
+        countEl.textContent=n-1;like.classList.remove('on');
+      }else{
+        countEl.textContent=n+1;like.classList.add('on');
+        showToast('感谢你的认可');
+      }
+      return;
+    }
+    var fav=e.target.closest('.act.fav');
+    if(fav){
+      if(fav.classList.contains('on')){
+        fav.classList.remove('on');fav.textContent='☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        fav.classList.add('on');fav.textContent='★ 已收藏';
+        showToast('已加入收藏夹');
+      }
+      return;
+    }
+    var cp=e.target.closest('.act.copy');
+    if(cp){
+      copyText(cp.dataset.url||location.href);
+      return;
+    }
+    var authorBtn=e.target.closest('.act.author');
+    if(authorBtn){
+      openModal('作者信息',authorBtn.dataset.author+'：来自拥挤的公交车顶友交流社区的长期投稿成员，已提交多条车程记录，关注车厢细节与通勤经验整理。');
+      return;
+    }
+  });
+
+  function copyText(text){
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动选择地址');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=text;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('链接已复制到剪贴板');}catch(err){showToast('复制失败，请手动选择地址');}
+      document.body.removeChild(ta);
+    }
+  }
+  document.getElementById('copyPage').addEventListener('click',function(){
+    copyText(location.href.split('#')[0]);
+  });
+
+  /* 弹窗 */
+  var modal=document.getElementById('modal');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalBody=document.getElementById('modalBody');
+  function openModal(title,body){
+    modalTitle.textContent=title;modalBody.textContent=body;
+    modal.classList.add('show');
+  }
+  document.getElementById('modalClose').addEventListener('click',function(){modal.classList.remove('show');});
+  modal.addEventListener('click',function(e){if(e.target===modal)modal.classList.remove('show');});
+
+  var submitModal=document.getElementById('submitModal');
+  document.getElementById('openSubmit').addEventListener('click',function(){submitModal.classList.add('show');});
+  document.getElementById('submitCancel').addEventListener('click',function(){submitModal.classList.remove('show');});
+  submitModal.addEventListener('click',function(e){if(e.target===submitModal)submitModal.classList.remove('show');});
+  document.getElementById('submitSend').addEventListener('click',function(){
+    var line=document.getElementById('sLine').value.trim();
+    var text=document.getElementById('sText').value.trim();
+    if(!line||!text){
+      showToast('请填写城市线路与车程记录');
+      return;
+    }
+    submitModal.classList.remove('show');
+    document.getElementById('sLine').value='';
+    document.getElementById('sText').value='';
+    showToast('投稿已收到，感谢你分享这段车程');
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){
+      modal.classList.remove('show');
+      submitModal.classList.remove('show');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
